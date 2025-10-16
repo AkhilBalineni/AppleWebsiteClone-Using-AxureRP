@@ -1,1 +1,4 @@
 # AppleWebsiteClone-Using-AxureRP
+AppleWebsiteClone is a high fidelity interactive prototype of the official Apple homepage designed using Axure RP and Figma for the course CSE 463 – Human Computer Interaction at Arizona State University. The objective was to replicate the visual hierarchy, typography, color palette, and interaction behavior of Apple.com by inspecting design elements using Chrome DevTools and translating them into a structured prototype.
+
+This project focuses on pixel level visual accuracy, hover state interactions, navigation consistency, sticky header behavior, and dropdown animations for search and shopping bag interactions. All navigation elements are linked to the official Apple website in new tabs to simulate real user flow. The footer, resource navigation blocks, theme banners, and product sections were recreated to maintain design rhythm and interaction fidelity similar to Apple's original user experience.
